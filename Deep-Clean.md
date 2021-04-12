@@ -22,3 +22,6 @@
 5. Start clean
 
 ### 3. Finish
+
+## Notes
+* The keg can remain open while cleaning.
