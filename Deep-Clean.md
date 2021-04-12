@@ -6,6 +6,8 @@
 * Cleaning tablet
 
 ## Steps
+Takes roughly 35 minutes
+
 ### 1. Prepare Equipment
 
 1. Fill Keg with **1 gal** of clean water
