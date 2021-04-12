@@ -11,7 +11,7 @@
 1. Fill Keg with **1 gal** of clean water
 2. Drop in cleaning tablet
 3. Fill resevoir with **.5 gal** of clean or distilled water
-4. Attach ball lock fittings, **black to out**
+4. Attach ball lock fittings, **black to out**, **gray to in**
 
 ### 2. Setup PicoBrew Pro
 
